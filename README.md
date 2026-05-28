@@ -1,6 +1,6 @@
 # Face Mask Detection System
 
-A Streamlit web application for detecting face masks in images using YOLOv8 deep learning model.
+A Streamlit web application for detecting face masks in images using YOLO11 deep learning model.
 
 ## Features
 
@@ -22,14 +22,14 @@ pip install -r requirements.txt
 ## Requirements
 
 - Python 3.8+
-- YOLOv8 model files in `train/weights/` directory
+- YOLO11 model files in `model/weights/` directory
 - Webcam (optional, for real-time detection)
 
 ## Model Files
 
 The application expects YOLO model files in the following structure:
 ```
-train/
+model/
 └── weights/
     ├── best.pt    # Best model weights
     └── last.pt    # Last training weights
@@ -80,7 +80,7 @@ streamlit run app.py
 
 ### Common Issues
 
-1. **Model not found**: Ensure `train/weights/` contains `.pt` files
+1. **Model not found**: Ensure `model/weights/` contains `.pt` files
 2. **No detections**: Lower the confidence threshold
 3. **Poor accuracy**: Check image quality and lighting conditions
 4. **Slow performance**: Reduce image size or use GPU acceleration
@@ -110,7 +110,7 @@ pip install -r requirements.txt
 ├── app.py              # Main Streamlit application
 ├── requirements.txt    # Python dependencies
 ├── README.md          # This file
-└── train/
+└── model/
     └── weights/
         ├── best.pt    # Best model weights
         └── last.pt    # Last training weights
@@ -123,7 +123,7 @@ This project is for educational and demonstration purposes.
 ## Acknowledgments
 
 - Built with [Streamlit](https://streamlit.io/)
-- Uses [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics)
+- Uses [Ultralytics YOLO11](https://github.com/ultralytics/ultralytics)
 - Computer vision with [OpenCV](https://opencv.org/)
 
 ## Support

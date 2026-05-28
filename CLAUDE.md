@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-MaskVision 智慧口罩检测系统 — a Streamlit web app for real-time face mask detection using YOLOv8/YOLOv11. The UI is entirely in Simplified Chinese.
+MaskVision 智慧口罩检测系统 — a Streamlit web app for real-time face mask detection using YOLO11. The UI is entirely in Simplified Chinese.
 
 ## Commands
 
@@ -33,7 +33,7 @@ Sidebar exposes model selection (best.pt / last.pt), confidence/IOU thresholds, 
 
 ## Model
 
-- Weights in `train/weights/` (best.pt, last.pt — YOLOv11 small, 19MB each)
+- Weights in `model/weights/` (best.pt, last.pt — YOLO11 small, 19MB each)
 - Two detection classes: `mask` (class 0, green) and `no_mask` (class 1, red)
 - Trained at 640×640 resolution, 100 epochs, batch 16
 

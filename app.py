@@ -82,7 +82,7 @@ with st.sidebar:
         index=0
     )
 
-    model_path = "train/weights/best.pt" if "best" in model_option else "train/weights/last.pt"
+    model_path = "model/weights/best.pt" if "best" in model_option else "model/weights/last.pt"
 
     # Confidence threshold
     confidence_threshold = st.slider(
